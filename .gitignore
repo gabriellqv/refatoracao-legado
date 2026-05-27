@@ -13,3 +13,7 @@ npm-debug.log
 yarn-error.log
 /.idea
 /.vscode
+/database/*.sqlite
+/bootstrap/cache/
+/storage/logs/
+/storage/framework/
